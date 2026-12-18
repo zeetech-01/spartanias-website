@@ -6,7 +6,7 @@ import About from "./components/aboutPage/About";
 import Services from "./components/servicesPage/Service";
 import Gallery from "./components/galleryPage/Gallery"; 
 import Contact from "./components/contactPage/Contact";
-import FAQ from "./components/faqPage/Faq";
+import FAQ from "./components/faqPage/FAQ";
 function App() {
   return (
     <BrowserRouter>
