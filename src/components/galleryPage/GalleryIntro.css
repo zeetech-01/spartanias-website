@@ -1,0 +1,51 @@
+
+.gallery-intro {
+  padding: 90px 0 70px;
+  background: #fff;
+}
+
+.gallery-intro-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.gallery-intro-label {
+  display: inline-block;
+  color: #d4ad61;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.gallery-intro-container h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  color: #10243a;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.gallery-intro-container p {
+  max-width: 850px;
+  margin: 0 auto;
+  color: #666;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+@media (max-width: 768px) {
+  .gallery-intro {
+    padding: 65px 0 50px;
+  }
+
+  .gallery-intro-container {
+    width: 92%;
+  }
+
+  .gallery-intro-container p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+}

@@ -1,0 +1,363 @@
+
+/* =========================
+   MAIN NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  min-height: 105px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 18px 3%;
+  background-color: #10243a;
+  color: #ffffff;
+  position: relative;
+  z-index: 1000;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* LOGO AND COMPANY NAME */
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-decoration: none;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.logo-image {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.logo-name {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.logo-subtitle {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.1px;
+  line-height: 1.5;
+  color: #d4ad61;
+}
+
+/* DESKTOP NAVIGATION */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 27px;
+  padding-right: 90px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #d4ad61;
+}
+
+/* QUOTE BUTTON */
+
+.nav-links a.quote-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #d4ad61;
+  color: #10243a;
+  padding: 15px 29px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 5px;
+  margin-left: 18px;
+  white-space: nowrap;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  letter-spacing: 3px;
+}
+
+.nav-links a.quote-button:hover {
+  background-color: #ffffff;
+  color: #10243a;
+}
+
+/* SERVICES MEGA MENU */
+
+.nav-services {
+  position: static;
+  display: flex;
+  align-items: center;
+}
+
+.nav-services-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-services-arrow {
+  font-size: 12px;
+  transition: transform 0.3s ease;
+}
+
+.nav-services:hover .nav-services-arrow {
+  transform: rotate(180deg);
+}
+
+.nav-services .services-dropdown {
+  display: block;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  box-sizing: border-box;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(15px);
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+  z-index: 9999;
+}
+
+.nav-services:hover .services-dropdown,
+.nav-services:focus-within .services-dropdown {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+/* HAMBURGER BUTTON */
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 1100px) {
+  .navbar {
+    min-height: 90px;
+    padding: 18px 4%;
+    gap: 15px;
+  }
+
+  .logo-image {
+    width: 60px;
+    height: 60px;
+  }
+
+  .logo-name {
+    font-size: 21px;
+  }
+
+  .logo-subtitle {
+    font-size: 9px;
+    letter-spacing: 0.6px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: calc(100% + 23px);
+    left: 0;
+    width: 100%;
+    max-height: calc(100vh - 130px);
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 15px 5% 25px;
+    background-color: #ffffff;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    border-radius: 22px 22px 0 0;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+    transform-origin: top;
+  }
+
+  .nav-links.active {
+    display: flex;
+    animation: menuDropDown 0.35s ease-out forwards;
+  }
+
+  @keyframes menuDropDown {
+    from {
+      opacity: 0;
+      transform: translateY(-15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .nav-links a {
+    color: #10243a;
+    padding: 20px 5px;
+    border-bottom: 1px solid #e1e4e8;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .nav-links a:hover {
+    color: #c5a66b;
+  }
+
+  .nav-services {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-services-link {
+    width: 100%;
+  }
+
+  .nav-services .services-dropdown {
+    display: block;
+    position: static;
+    width: 100%;
+    padding: 15px 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
+  }
+
+  .services-dropdown-container,
+  .services-dropdown-list {
+    grid-template-columns: 1fr;
+  }
+
+  .services-dropdown-cta {
+    display: none;
+  }
+
+  .nav-links a.quote-button {
+    margin-top: 25px;
+    padding: 18px;
+    text-align: center;
+    border-bottom: none;
+    background-color: #efeeee;
+    color: #10243a;
+    border-radius: 10px;
+  }
+
+  .nav-links a.quote-button:hover {
+    background-color: #d4ad61;
+    color: #10243a;
+  }
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 5%;
+    min-height: 85px;
+    gap: 10px;
+  }
+
+  .navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    flex-shrink: 1;
+  }
+
+  .logo-image {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+  }
+
+  .logo-text {
+    min-width: 0;
+  }
+
+  .logo-name {
+    font-size: 19px;
+    letter-spacing: 1px;
+  }
+
+  .logo-subtitle {
+    font-size: 7px;
+    letter-spacing: 0.4px;
+  }
+
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .nav-links {
+    top: calc(100% + 18px);
+    max-height: calc(100vh - 110px);
+    padding: 12px 5% 22px;
+    border-radius: 20px 20px 0 0;
+  }
+
+  .nav-links a {
+    padding: 18px 5px;
+  }
+
+  .nav-links a.quote-button {
+    margin-top: 20px;
+    padding: 17px;
+  }
+}
+
+/* FORCE HAMBURGER TO RIGHT SIDE */
+
+@media (max-width: 480px) {
+  header.navbar > button.menu-toggle {
+    position: absolute !important;
+    right: 20px !important;
+    left: auto !important;
+    margin: 0 !important;
+    transform: none !important;
+    z-index: 1001;
+  }
+}

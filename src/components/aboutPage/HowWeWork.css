@@ -1,0 +1,244 @@
+/* ==========================================
+   HOW WE WORK SECTION
+========================================== */
+
+.how-we-work-section {
+  width: 100%;
+  background: #f4f4f8;
+  padding: 80px 2.5% 100px;
+  MARGIN-TOP: 70px;
+}
+
+.how-we-work-container {
+  width: 100%;
+  max-width: 1800px;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   SECTION HEADER
+========================================== */
+
+.how-we-work-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  margin-bottom: 85px;
+}
+
+/* LEFT HEADER */
+
+.how-we-work-heading {
+  max-width: 750px;
+}
+
+.how-we-work-label {
+  display: block;
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #e65b25;
+  margin-bottom: 25px;
+}
+
+.how-we-work-heading h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(36px, 4vw, 35px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  color: #1c1947;
+  margin: 0;
+  max-width: 700px;
+}
+
+/* RIGHT DESCRIPTION */
+
+.how-we-work-intro {
+  font-family: "Manrope", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #7a7898;
+  max-width: 850px;
+  margin: 0;
+}
+
+/* ==========================================
+   CARDS GRID
+========================================== */
+
+.how-we-work-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* ==========================================
+   WORK CARDS
+========================================== */
+
+.how-we-work-card {
+  background: #ffffff;
+  border-radius: 9px;
+  padding: 24px 28px 20px;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+}
+.how-we-work-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.how-we-work-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(28, 25, 71, 0.08);
+}
+
+/* NUMBER */
+
+.how-we-work-number {
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #e65b25;
+}
+
+/* CARD CONTENT */
+
+.how-we-work-card-content {
+  margin-top: 38px;
+}
+
+.how-we-work-card-content h3 {
+  font-family: "Manrope", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #1c1947;
+  margin: 0 0 20px;
+}
+
+.how-we-work-card-content p {
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: #7a7898;
+  margin: 0;
+}
+
+/* ==========================================
+   LARGE TABLET
+========================================== */
+
+@media (max-width: 1200px) {
+  .how-we-work-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .how-we-work-card {
+    min-height: 350px;
+  }
+
+  .how-we-work-card-content {
+    margin-top: 50px;
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+  .how-we-work-section {
+    padding: 75px 5%;
+  }
+
+  .how-we-work-header {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-bottom: 50px;
+  }
+
+  .how-we-work-heading h2 {
+    font-size: 40px;
+  }
+  .how-we-work-number{
+    font-size: 18px;
+  }
+
+  .how-we-work-intro {
+    font-size: 18px;
+  }
+  .how-we-work-card-content h3 {
+    font-size: 18px;
+    margin-top: 5px;
+  }
+  .how-we-work-card-content p{
+    font-size: 16px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+@media (max-width: 820px) {
+  .how-we-work-heading h2{
+    font-size: 35px;
+  }
+}
+@media (max-width: 600px) {
+  .how-we-work-section {
+    padding: 60px 5%;
+  }
+
+  .how-we-work-header {
+    margin-bottom: 35px;
+  }
+
+  .how-we-work-heading h2 {
+    font-size: 28px;
+    letter-spacing: -0.8px;
+  }
+
+  .how-we-work-label {
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+
+  .how-we-work-intro {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .how-we-work-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .how-we-work-card {
+    min-height: auto;
+    padding: 35px 28px;
+  }
+
+  .how-we-work-card-content {
+    margin-top: 40px;
+  }
+
+  .how-we-work-card-content h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+.how-we-work-number {
+    font-size: 13px;
+}
+
+  .how-we-work-card-content p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+}

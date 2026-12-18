@@ -1,0 +1,385 @@
+/* =========================================
+   FAQ HERO SECTION
+========================================= */
+.faq-hero {
+  position: relative;
+  width: 100%;
+  height: 65vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      to right,
+     rgba(16, 36, 58, 0.90) 0%,
+      rgba(16, 36, 58, 0.60) 45%,
+      rgba(16, 36, 58, 0.10) 100%
+    ),
+    url("/images/faq.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 10px 3%;
+  color: #ffffff;
+}
+
+/* DARK OVERLAY */
+.faq-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(16, 26, 44, 0.94) 0%,
+    rgba(16, 26, 44, 0.82) 45%,
+    rgba(16, 26, 44, 0.60) 100%
+  );
+  z-index: 1;
+}
+
+/* CONTAINER */
+.faq-hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   BREADCRUMB
+========================================= */
+.faq-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #c0c8d4;
+  margin-top: 70px;
+}
+
+.faq-home-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #c0c8d4;
+  transition: color 0.3s ease;
+}
+
+.faq-home-icon {
+  font-size: 16px;
+  color: #a8894b;
+}
+
+.faq-home-link:hover {
+  color: #a8894b;
+}
+
+.faq-breadcrumb-separator {
+  color: #a8894b;
+}
+
+.faq-breadcrumb-current {
+  color: #ffffff;
+}
+
+/* =========================================
+   HERO CONTENT
+========================================= */
+.faq-hero-content {
+  max-width: 750px;
+}
+
+/* LABEL */
+.faq-hero-label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #a8894b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.faq-hero-line {
+  width: 35px;
+  height: 4px;
+  background: #a8894b;
+}
+
+/* HEADING */
+.faq-hero-content h1 {
+  color: #ffffff;
+  font-size: clamp(45px, 5vw, 50px);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 15px 0;
+}
+
+.faq-hero-content p {
+  color: #d0d6df;
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 650px;
+  margin-bottom: 35px;
+}
+
+/* =========================================
+   CTA BUTTON
+========================================= */
+.faq-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background: #a8894b;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-bottom: 17px;
+}
+
+.faq-hero-btn span {
+  font-size: 22px;
+  transition: transform 0.3s ease;
+}
+
+.faq-hero-btn:hover {
+  background: #96763d;
+  transform: translateY(-3px);
+}
+
+.faq-hero-btn:hover span {
+  transform: translateX(5px);
+}
+
+/* =========================================
+   1024px - SMALL LAPTOP / TABLET
+========================================= */
+@media (max-width: 1024px) {
+  .faq-hero {
+    min-height: 600px;
+    padding: 90px 6%;
+    background-position: center 35%;
+  }
+
+  .faq-hero-content {
+    max-width: 700px;
+  }
+
+  .faq-hero-content h1 {
+    font-size: 60px;
+  }
+
+  .faq-hero-content p {
+    font-size: 17px;
+  }
+}
+
+/* =========================================
+   912px - TABLET
+========================================= */
+@media (max-width: 912px) {
+  .faq-hero {
+    height: 500px;
+    padding: 85px 6%;
+    background-position: center 30%;
+  }
+  .faq-breadcrumb{
+    font-size: 17px;
+  }
+
+  .faq-hero-overlay {
+    background: rgba(16, 26, 44, 0.78);
+  }
+
+  .faq-breadcrumb {
+    margin-bottom: 50px;
+  }
+
+  .faq-hero-content h1 {
+    font-size: 55px;
+  }
+}
+
+/* =========================================
+   820px - TABLET
+========================================= */
+@media (max-width: 820px) {
+  .faq-hero {
+    height: 400px;
+    padding: 80px 6%;
+    background-position: center 30%;
+  }
+
+  .faq-hero-content {
+    max-width: 650px;
+  }
+
+  .faq-hero-content h1 {
+    font-size: 50px;
+  }
+
+  .faq-hero-content p {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   768px - SMALL TABLET
+========================================= */
+@media (max-width: 768px) {
+  .faq-hero {
+    min-height: 550px;
+    padding: 75px 6%;
+    background-position: center 25%;
+  }
+
+  .faq-hero-overlay {
+    background: rgba(16, 26, 44, 0.82);
+  }
+
+  .faq-breadcrumb {
+    margin-bottom: 45px;
+    font-size: 13px;
+  }
+
+  .faq-hero-content h1 {
+    font-size: 46px;
+  }
+
+  .faq-hero-content p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+}
+
+/* =========================================
+   680px - LARGE MOBILE
+========================================= */
+@media (max-width: 540px) {
+ .faq-hero {
+    height: 410px;
+    padding: 70px 6%;
+    background-position: center 25%;
+  }
+ .faq-breadcrumb{
+    margin-top: 80px;
+  }
+  .faq-hero-label{
+    margin-top: -5px;
+  }
+  .faq-hero-content h1 {
+    font-size: 38px;
+  }
+
+}
+@media (max-width: 680px) {
+  .faq-hero {
+    min-height: 200px;
+    padding: 70px 6%;
+    background-position: center 25%;
+  }
+
+  .faq-breadcrumb {
+    margin-bottom: 40px;
+    font-size: 15px;
+  }
+
+  .faq-hero-content h1 {
+    font-size: 42px;
+  }
+
+  .faq-hero-content p {
+    max-width: 100%;
+    font-size: 15px;
+  }
+
+  .faq-hero-btn {
+    padding: 16px 26px;
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   500px - MOBILE
+========================================= */
+@media (max-width: 500px) {
+  .faq-hero {
+    min-height: 500px;
+    padding: 65px 6%;
+    background-position: center 20%;
+  }
+
+  .faq-hero-overlay {
+    background: rgba(16, 26, 44, 0.84);
+  }
+
+  .faq-hero-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    gap: 10px;
+  }
+
+  .faq-hero-line {
+    width: 25px;
+    height: 3px;
+  }
+
+  .faq-hero-content h1 {
+    font-size: 38px;
+    line-height: 1.15;
+    margin: 20px 0;
+  }
+
+  .faq-hero-content p {
+    font-size: 15px;
+    line-height: 1.75;
+    margin-bottom: 28px;
+  }
+
+  .faq-hero-btn {
+    padding: 15px 24px;
+    font-size: 14px;
+    gap: 15px;
+  }
+
+  .faq-hero-btn span {
+    font-size: 20px;
+  }
+}
+
+/* =========================================
+   380px - SMALL PHONES
+========================================= */
+@media (max-width: 380px) {
+  .faq-hero {
+    min-height: 480px;
+    padding: 60px 5%;
+  }
+
+  .faq-breadcrumb {
+    gap: 10px;
+    margin-bottom: 35px;
+    font-size: 12px;
+  }
+
+  .faq-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .faq-hero-content p {
+    font-size: 14px;
+  }
+
+  .faq-hero-btn {
+    padding: 14px 22px;
+  }
+}

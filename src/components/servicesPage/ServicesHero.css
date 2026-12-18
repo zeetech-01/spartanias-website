@@ -1,0 +1,140 @@
+
+.services-hero {
+  position: relative;
+  width: 100%;
+  min-height: 125px;
+  background:
+    linear-gradient(
+      to right,
+      rgba(36, 66, 98, 0.9) 0%,
+      rgba(155, 195, 238, 0.6) 45%,
+      rgba(52, 90, 130, 0.1) 100%
+    ),
+    url("/images/services.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.services-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(12, 20, 39, 0.96) 0%,
+    rgba(12, 20, 39, 0.82) 55%,
+    rgba(12, 20, 39, 0.65) 100%
+  );
+}
+
+.services-hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1400px;
+ margin-top: -40px;
+  padding: 100px 3% 37px;
+  color: #ffffff;
+}
+
+.services-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  margin-bottom: 16px;
+  color: #cbd5e1;
+}
+
+.services-breadcrumb a {
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.services-breadcrumb a:hover {
+  color:  #c8a051
+}
+
+.breadcrumb-current {
+  color:  #d4ad61
+}
+
+.services-hero h1 {
+  font-size: clamp(45px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 20px;
+  color: #ffffff;
+}
+
+.services-hero-container > p {
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 700px;
+  color: #d1d5db;
+  margin: 0;
+}
+
+/* TABLET */
+@media (max-width: 992px) {
+  .services-hero {
+    min-height: 420px;
+  }
+
+  .services-hero-container {
+    padding: 90px 5% 70px;
+  }
+
+  .services-hero-container > p {
+    font-size: 19px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .services-hero {
+    min-height: 380px;
+    background-position: center;
+  }
+
+  .services-hero-container {
+    padding: 75px 6% 60px;
+  }
+
+  .services-breadcrumb {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .services-hero h1 {
+    font-size: 42px;
+  }
+
+  .services-hero-container > p {
+    font-size: 17px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-hero {
+    min-height: 340px;
+  }
+
+  .services-hero-container {
+    padding: 65px 5% 50px;
+  }
+
+  .services-hero h1 {
+    font-size: 36px;
+  }
+
+  .services-hero-container > p {
+    font-size: 16px;
+  }
+}

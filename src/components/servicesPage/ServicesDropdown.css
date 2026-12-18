@@ -1,0 +1,244 @@
+
+/* =========================================
+   SERVICES MEGA MENU
+========================================= */
+
+.services-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    background: #ffffff;
+    padding: 38px 2%;
+    border-top: 1px solid #e8e8e8;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    z-index: 9999;
+}
+
+/* Show when the Services parent is hovered */
+
+.nav-services:hover > .services-dropdown {
+    display: block;
+}
+
+/* Main layout */
+
+.services-dropdown-container {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(280px, 0.75fr);
+    gap: 35px;
+    align-items: stretch;
+}
+
+/* =========================================
+   SERVICES GRID
+========================================= */
+
+.services-dropdown-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 18px;
+  align-items: start;
+}
+
+.services-dropdown-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 12px 10px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #101828 !important;
+  background: transparent;
+  height: fit-content;
+  min-width: 0;
+  box-sizing: border-box;
+  transition: background 0.3s ease;
+}
+
+.services-dropdown-item:hover {
+  background: #f1f3f6;
+}
+/* ICON */
+
+.services-dropdown-icon {
+    width: 53px;
+    height: 53px;
+    min-width: 53px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f2f4;
+    border-radius: 12px;
+    font-size: 21px;
+    color: #10243a;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.services-dropdown-item:hover .services-dropdown-icon {
+    background: #E65B25;
+    color: #ffffff;
+}
+
+/* TEXT CONTENT */
+
+.services-dropdown-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.services-dropdown-info h4 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 2px 0 5px;
+  color: #101828;
+}
+
+.services-dropdown-info p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+  color: #526078;
+}
+/* =========================================
+   RIGHT CTA PANEL
+========================================= */
+
+.services-dropdown-cta {
+    background: #10243a;
+    color: #ffffff;
+    border-radius: 14px;
+    padding: 38px 32px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.services-cta-label {
+    color: #E65B25;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+    margin-bottom: 18px;
+}
+
+.services-dropdown-cta h3 {
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 20px;
+    color: #ffffff;
+}
+
+.services-dropdown-cta p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #cbd5e1;
+    margin: 0 0 30px;
+}
+
+.services-dropdown-cta .services-cta-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #E65B25 !important;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: auto;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+.services-dropdown-cta .services-cta-link:hover {
+    color: #ff8756 !important;
+}
+
+/* =========================================
+   NAVBAR LINK OVERRIDE
+========================================= */
+
+.nav-links .services-dropdown a.services-dropdown-item {
+    color: #101828 !important;
+    font-size: 15px;
+    font-weight: 400;
+    padding: 18px 15px;
+    white-space: normal;
+    border: none;
+}
+
+.nav-links .services-dropdown a.services-dropdown-item:hover {
+    color: #101828 !important;
+}
+
+.nav-links .services-dropdown a.services-cta-link {
+    color: #E65B25 !important;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 0;
+    border: none;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .services-dropdown-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .services-dropdown-cta {
+        min-height: 230px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .services-dropdown {
+        padding: 20px 0;
+    }
+
+    .services-dropdown-list {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .services-dropdown-item {
+        padding: 12px 10px;
+    }
+
+    .services-dropdown-icon {
+        width: 50px;
+        height: 50px;
+        min-width: 50px;
+        font-size: 19px;
+    }
+
+    .services-dropdown-info h4 {
+        font-size: 16px;
+    }
+
+    .services-dropdown-info p {
+        font-size: 14px;
+    }
+
+    .services-dropdown-cta {
+        display: none;
+    }
+}

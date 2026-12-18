@@ -1,0 +1,420 @@
+
+/* ==============================
+   PROJECTS PREVIEW SECTION
+============================== */
+
+.projects-preview-section {
+  width: 100%;
+  background: #ffffff;
+  padding: 100px 0;
+  overflow: hidden;
+}
+
+.projects-preview-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.projects-preview-header {
+  margin-bottom: 45px;
+}
+
+.projects-heading-content {
+  max-width: 750px;
+}
+
+.projects-preview-label {
+  display: block;
+  color: #e3b341;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.projects-heading-content h2 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #102b5c;
+  line-height: 1.2;
+  margin: 0 0 20px;
+}
+
+.projects-preview-description {
+  font-size: 16px;
+  color: #697586;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: 0;
+}
+
+/* ==============================
+   PROJECT CAROUSEL
+============================== */
+
+.projects-carousel {
+  width: 100%;
+  position: relative;
+}
+
+.projects-carousel-window {
+  width: 100%;
+  overflow: hidden;
+}
+
+.projects-carousel-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.projects-carousel-slide {
+  min-width: 0;
+  box-sizing: border-box;
+  padding-right: 15px;
+}
+
+/* ==============================
+   PROJECT CARD
+============================== */
+
+.projects-preview-card {
+  display: block;
+  width: 100%;
+  height: 390px;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  background: #102b5c;
+}
+
+.projects-preview-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.projects-preview-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(8, 18, 38, 0.16);
+}
+
+
+.projects-preview-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.projects-preview-card:hover img {
+  transform: scale(1.07);
+}
+
+/* ==============================
+   OVERLAY
+============================== */
+
+.projects-preview-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  background: linear-gradient(
+    to top,
+    rgba(8, 18, 38, 0.88) 0%,
+    rgba(8, 18, 38, 0.4) 40%,
+    rgba(8, 18, 38, 0.05) 80%
+  );
+  transition: background 0.4s ease;
+}
+
+.projects-preview-card:hover .projects-preview-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(8, 18, 38, 0.92) 0%,
+    rgba(8, 18, 38, 0.45) 50%,
+    rgba(8, 18, 38, 0.15) 100%
+  );
+}
+
+/* ==============================
+   CARD TEXT
+============================== */
+
+.projects-preview-card-content {
+  padding: 30px;
+  width: 100%;
+}
+
+.projects-card-category {
+  display: inline-block;
+  color: #e3b341;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.projects-preview-card-content h3 {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.4;
+  transition: transform 0.4s ease;
+}
+
+.projects-preview-card:hover .projects-preview-card-content h3 {
+  transform: translateY(-3px);
+}
+
+/* ==============================
+   SLIDER FOOTER
+============================== */
+
+.projects-carousel-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 35px;
+  gap: 30px;
+}
+
+/* ==============================
+   TWO NAVIGATION BUTTONS
+============================== */
+
+.projects-carousel-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.projects-carousel-nav {
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(16, 43, 92, 0.18);
+  background: #ffffff;
+  color: #102b5c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.projects-carousel-nav svg {
+  width: 20px;
+  height: 20px;
+}
+
+.projects-carousel-nav:hover {
+  background: #102b5c;
+  color: #ffffff;
+  border-color: #102b5c;
+}
+
+/* ==============================
+   EXPLORE ALL PROJECTS
+============================== */
+
+.projects-explore-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #262b32;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.projects-explore-link:hover {
+  color: #e3b341;
+}
+
+/* SMALL ROUND ARROW */
+
+.projects-explore-link .projects-explore-arrow {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  border-radius: 50%;
+  padding: 0;
+  background: #102b5c;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  color: #ffffff;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.projects-explore-link .projects-explore-arrow svg {
+  width: 13px;
+  height: 13px;
+  display: block;
+}
+
+.projects-explore-link:hover .projects-explore-arrow {
+  background: #e3b341;
+  color: #102b5c;
+  transform: translateX(3px);
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 1024px) {
+  .projects-preview-section {
+    padding: 85px 0;
+  }
+
+  .projects-preview-container {
+    padding: 0 30px;
+  }
+
+  .projects-heading-content h2 {
+    font-size: 42px;
+  }
+
+  .projects-preview-card {
+    height: 360px;
+  }
+
+  .projects-preview-card-content {
+    padding: 25px;
+  }
+
+  .projects-preview-card-content h3 {
+    font-size: 22px;
+  }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 600px) {
+  .projects-preview-section {
+    padding: 65px 0;
+  }
+
+  .projects-preview-container {
+    padding: 0 22px;
+  }
+
+  .projects-preview-header {
+    margin-bottom: 30px;
+  }
+
+  .projects-preview-label {
+    font-size: 15px;
+    margin-bottom: 13px;
+  }
+
+  .projects-heading-content h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+  }
+
+  .projects-preview-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .projects-carousel-slide {
+    padding-right: 0;
+  }
+
+  .projects-preview-card {
+    height: 460px;
+  }
+
+  .projects-preview-card-content {
+    padding: 25px;
+  }
+
+  .projects-preview-card-content h3 {
+    font-size: 22px;
+  }
+
+  .projects-card-category {
+    font-size: 12px;
+  }
+
+  .projects-carousel-footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin-top: 25px;
+  }
+
+  .projects-carousel-controls {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .projects-carousel-nav {
+    width: 45px;
+    height: 45px;
+  }
+
+  /* KEEP EXPLORE ARROW SMALL AND ROUND ON MOBILE */
+
+  .projects-explore-link .projects-explore-arrow {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    border-radius: 50%;
+  }
+
+  .projects-explore-link .projects-explore-arrow svg {
+    width: 13px;
+    height: 13px;
+  }
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 380px) {
+  .projects-preview-container {
+    padding: 0 18px;
+  }
+
+  .projects-preview-card {
+    height: 420px;
+  }
+
+  .projects-heading-content h2 {
+    font-size: 27px;
+  }
+
+  .projects-preview-card-content h3 {
+    font-size: 20px;
+  }
+}
+
+/* ==============================
+   REDUCED MOTION
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .projects-carousel-track,
+  .projects-preview-card img,
+  .projects-preview-overlay,
+  .projects-preview-card-content h3,
+  .projects-explore-arrow {
+    transition: none;
+  }
+}

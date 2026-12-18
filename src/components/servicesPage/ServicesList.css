@@ -1,0 +1,330 @@
+
+/* =====================================
+   SERVICES SECTION
+===================================== */
+
+.services-list-section {
+  padding: 90px 0 100px;
+  background: #fff;
+}
+
+.services-list-container {
+  width: 96%;
+  max-width: 1700px;
+  margin: 0 auto;
+}
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.services-list-heading {
+  max-width: 1000px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.services-list-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: #10243a;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 17px;
+}
+
+.services-list-eyebrow::before {
+  content: "";
+  width: 35px;
+  height: 2px;
+  background: #d4ad61;
+}
+
+.services-list-heading h2 {
+  font-size: clamp(36px, 3vw, 45px);
+  color: #10243a;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+.services-list-heading h2 span {
+  color: #d4ad61;
+}
+
+.services-list-heading p {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #53647a;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   GRID
+===================================== */
+
+.services-list-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 18px;
+  row-gap: 35px;
+  align-items: stretch;
+}
+/* =====================================
+   CARD
+===================================== */
+
+.services-list-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #dce3ed;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  gap: -20px;
+}
+
+.services-list-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(16, 36, 58, 0.10);
+}
+
+/* =====================================
+   IMAGE
+===================================== */
+
+.services-list-image {
+  position: relative;
+  height: 290px;
+  overflow: hidden;
+}
+
+.services-list-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.services-list-card:hover .services-list-image img {
+  transform: scale(1.05);
+}
+
+.services-list-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(16, 36, 58, 0.02) 35%,
+    rgba(16, 36, 58, 0.55) 100%
+  );
+}
+
+/* =====================================
+   ICON
+===================================== */
+
+.services-list-icon {
+  position: absolute;
+  left: 20px;
+  bottom: 28px;
+  width: 53px;
+  height: 53px;
+  background: #d4ad61;
+  color: #10243a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-size: 26px;
+  transition: 0.3s ease;
+}
+
+.services-list-card:hover .services-list-icon {
+  background: #fff;
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   CARD CONTENT
+===================================== */
+
+.services-list-card-body {
+  padding: 28px 32px 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.services-list-card-body h3 {
+  font-size: 20px;
+  line-height: 1.4;
+  color: #10243a;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.services-list-card-body > p {
+  color: #526176;
+  font-size: 15px;
+  line-height: 1.75;
+  margin-bottom: 27px;
+}
+
+/* =====================================
+   FEATURE LIST
+===================================== */
+
+.services-list-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px;
+}
+
+.services-list-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #526176;
+  font-size: 15px;
+  line-height: 1.1;
+  margin-bottom: 13px;
+}
+
+.service-check {
+  color: #d4ad61;
+  font-size: 21px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* =====================================
+   REQUEST LINK
+===================================== */
+
+.services-request-link {
+  margin-top: -25px;
+  padding-top: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  width: fit-content;
+  color: #10243a;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.services-request-link span {
+  font-size: 24px;
+  transition: transform 0.3s ease;
+}
+.services-request-link:hover {
+  color: #d4ad61;
+}
+
+.services-request-link:hover span {
+  transform: translateX(5px);
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1100px) {
+  .services-list-container {
+    width: 94%;
+  }
+
+  .services-list-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .services-list-image {
+    height: 270px;
+  }
+
+  .services-list-card-body {
+    padding: 28px;
+  }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 700px) {
+  .services-list-section {
+    padding: 65px 0 75px;
+  }
+
+  .services-list-container {
+    width: 92%;
+  }
+
+  .services-list-heading {
+    margin-bottom: 45px;
+  }
+
+  .services-list-eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+  }
+
+  .services-list-heading h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+
+  .services-list-heading p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .services-list-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .services-list-image {
+    height: 280px;
+  }
+
+  .services-list-icon {
+    left: 22px;
+    bottom: 22px;
+    width: 50px;
+    height: 50px;
+    font-size: 23px;
+  }
+
+  .services-list-card-body {
+    padding: 25px;
+  }
+
+  .services-list-card-body h3 {
+    font-size: 18px;
+  }
+
+  .services-list-card-body > p {
+    font-size: 14px;
+  }
+
+  .services-list-features li {
+    font-size: 14px;
+    line-height: 1.0;
+  }
+  .services-request-link {
+    font-size: 15px;
+  }
+}

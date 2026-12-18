@@ -1,0 +1,387 @@
+/* =========================
+   SPARTANIAS FOOTER
+========================= */
+
+.spartanias-footer {
+  background: #0c1020;
+  color: #d1d5db;
+  position: relative;
+  overflow: hidden;
+  font-family: inherit;
+  margin-top: 0;
+}
+
+/* =========================
+   FOOTER GRID
+========================= */
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1.2fr;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 70px 40px 90px;
+}
+
+.footer-column {
+  position: relative;
+  padding: 0 30px;
+  min-height: 100%;
+}
+
+.footer-column:first-child {
+  padding-left: 0;
+}
+
+.footer-column:last-child {
+  padding-right: 0;
+}
+
+/* =========================
+   VERTICAL DIVIDER LINES
+========================= */
+
+.footer-column:not(:first-child)::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -70px;
+  bottom: -90px;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* =========================
+   SOFT FALLING LIGHT
+========================= */
+
+.footer-column:not(:first-child)::after {
+  content: "";
+  position: absolute;
+  left: -1px;
+  top: -70px;
+  width: 2px;
+  height: 40px;
+
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    rgba(255, 255, 255, 0.65),
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.15);
+  opacity: 0;
+  animation: fallingLight 5s linear infinite;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Staggered animation timing */
+
+.footer-column:nth-child(2)::after {
+  animation-delay: 0s;
+}
+
+.footer-column:nth-child(3)::after {
+  animation-delay: 2s;
+}
+
+.footer-column:nth-child(4)::after {
+  animation-delay: 4s;
+}
+
+@keyframes fallingLight {
+  0% {
+    top: -70px;
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 0.5;
+  }
+
+  85% {
+    opacity: 0.3;
+  }
+
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+/* =========================
+   COLUMN HEADINGS
+========================= */
+
+.footer-column h3 {
+  font-size: 25px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  position: relative;
+}
+
+.footer-column h3::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* =========================
+   BRAND
+========================= */
+
+.footer-logo {
+  display: inline-block;
+  font-size: 35px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 22px;
+  transition: color 0.3s ease;
+}
+
+.footer-logo:hover {
+  color: #e3b341;
+}
+
+.footer-description {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #aeb8c8;
+  max-width: 350px;
+  margin-bottom: 28px;
+}
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-socials a {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+  background: #e3b341;
+  color: #0c1020;
+  transform: translateY(-4px);
+}
+
+/* =========================
+   FOOTER LINKS WITH FINE ICON
+========================= */
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 22px;
+  position: relative;
+  padding-left: 22px;
+}
+
+.footer-links li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  top: -2px;
+  color: #e3b341;
+  font-size: 22px;
+  font-weight: 400;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-links li:hover::before {
+  transform: translateX(4px);
+  color: #ffffff;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #d1d5db;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #e3b341;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 25px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.footer-contact-item svg {
+  color: #e3b341;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.footer-contact-item a {
+  color: #d1d5db;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-contact-item a:hover {
+  color: #e3b341;
+}
+
+/* =========================
+   COPYRIGHT SECTION
+========================= */
+
+.footer-bottom {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+}
+
+.footer-bottom-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 25px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-bottom-content p {
+  color: #aeb8c8;
+  font-size: 14px;
+  margin: 0;
+}
+
+.footer-bottom-tagline {
+  letter-spacing: 1px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+  .spartanias-footer {
+    margin-top: 80px;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 50px;
+    padding: 70px 30px;
+  }
+
+  .footer-column:nth-child(3) {
+    padding-left: 0;
+  }
+
+  .footer-column:nth-child(3)::before,
+  .footer-column:nth-child(3)::after {
+    display: none;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .spartanias-footer {
+    margin-top: 60px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    row-gap: 40px;
+    padding: 60px 22px 50px;
+  }
+
+  .footer-column {
+    padding: 0;
+    min-height: auto;
+  }
+
+  .footer-column:not(:first-child)::before,
+  .footer-column:not(:first-child)::after {
+    display: none;
+  }
+
+  .footer-column h3 {
+    font-size: 22px;
+  }
+
+  .footer-logo {
+    font-size: 29px;
+  }
+
+  .footer-description {
+    font-size: 14px;
+  }
+
+  .footer-links li {
+    margin-bottom: 18px;
+  }
+
+  .footer-bottom-content {
+    padding: 22px;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .footer-bottom-content p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+}
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-column:not(:first-child)::after {
+    animation: none;
+  }
+
+  .footer-links li::before {
+    transition: none;
+  }
+}

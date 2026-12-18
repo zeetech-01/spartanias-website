@@ -1,0 +1,60 @@
+
+.scroll-to-top {
+  position: fixed;
+  bottom: 50px;
+  right: 30px;
+  width: 55px;
+  height: 55px;
+  background: #d4ad61;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  cursor: pointer;
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.scroll-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.scroll-to-top:hover {
+  background: #a37f36;
+  transform: translateY(-4px);
+}
+
+@media (max-width: 820px) {
+   .scroll-to-top {
+    right: 32px;
+    bottom: 35px;
+    width: 65px;
+    height: 65px;
+    font-size: 30px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .scroll-to-top {
+    right: 32px;
+    bottom: 32px;
+    width: 52px;
+    height: 52px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-to-top {
+    transition: none;
+  }
+}
