@@ -230,7 +230,7 @@ function GalleryProjects() {
 
   const location = useLocation();
 
-  // Scroll to Explore Our Projects when arriving through the project link
+  // Scroll to the project gallery when arriving through a project link
   useEffect(() => {
     if (location.hash === "#project-gallery") {
       const timer = setTimeout(() => {
@@ -251,14 +251,32 @@ function GalleryProjects() {
           (project) => project.category === activeCategory
         );
 
+  // Show only six projects initially
   const visibleProjects =
     activeCategory === "All Projects" && !showAll
       ? filteredProjects.slice(0, 6)
       : filteredProjects;
 
+  // Handle View All and Show Less
+  const handleViewToggle = () => {
+    if (showAll) {
+      setShowAll(false);
+
+      setTimeout(() => {
+        document.getElementById("project-gallery")?.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        });
+      }, 100);
+    } else {
+      setShowAll(true);
+    }
+  };
+
   return (
     <section className="gallery-projects" id="project-gallery">
       <div className="gallery-projects-container">
+
         {/* Gallery Introduction */}
         <div className="gallery-intro">
           <h2>
@@ -321,12 +339,13 @@ function GalleryProjects() {
             <div className="gallery-view-all">
               <button
                 className="gallery-view-btn"
-                onClick={() => setShowAll(!showAll)}
+                onClick={handleViewToggle}
               >
                 {showAll ? "Show Less" : "View All Projects"}
               </button>
             </div>
           )}
+
       </div>
     </section>
   );

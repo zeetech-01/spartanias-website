@@ -1,4 +1,5 @@
 
+import { FaHome } from "react-icons/fa";
 import "./ServicesHero.css";
 
 function ServicesHero() {
@@ -8,8 +9,13 @@ function ServicesHero() {
 
       <div className="services-hero-container">
         <div className="services-breadcrumb">
-          <a href="/">Home</a>
+          <a href="/">
+            <FaHome className="breadcrumb-home-icon" />
+            Home
+          </a>
+
           <span>›</span>
+
           <span className="breadcrumb-current">Services</span>
         </div>
 

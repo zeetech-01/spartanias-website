@@ -33,23 +33,47 @@
   transform: translateY(-4px);
 }
 
+/* Tablets */
 @media (max-width: 820px) {
-   .scroll-to-top {
+  .scroll-to-top {
     right: 32px;
     bottom: 35px;
-    width: 65px;
-    height: 65px;
-    font-size: 30px;
+    width: 60px;
+    height: 60px;
+    font-size: 27px;
   }
 }
 
-
+/* Small tablets and large phones */
 @media (max-width: 768px) {
   .scroll-to-top {
-    right: 32px;
-    bottom: 32px;
+    right: 25px;
+    bottom: 30px;
     width: 52px;
     height: 52px;
+    font-size: 23px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 450px) {
+  .scroll-to-top {
+    right: 18px;
+    bottom: 22px;
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+  .scroll-to-top {
+    right: 15px;
+    bottom: 18px;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
   }
 }
 

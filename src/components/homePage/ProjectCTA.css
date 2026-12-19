@@ -395,6 +395,9 @@
   .projects-preview-card {
     height: 420px;
   }
+  .projects-preview-card-content{
+    margin-top: -50px;
+  }
 
   .projects-heading-content h2 {
     font-size: 27px;
@@ -402,6 +405,7 @@
 
   .projects-preview-card-content h3 {
     font-size: 20px;
+    margin-bottom: 20px;
   }
 }
 

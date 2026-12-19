@@ -41,6 +41,14 @@
   color: #ffffff;
 }
 
+.breadcrumb-home-icon {
+  color: #c9a65c;
+  font-size: 15px;
+  margin-right: 8px;
+  vertical-align: middle;
+  margin-top: -7px;
+}
+
 .services-breadcrumb {
   display: flex;
   align-items: center;
@@ -123,18 +131,19 @@
 
 @media (max-width: 480px) {
   .services-hero {
-    min-height: 340px;
+    min-height: 325px;
   }
 
   .services-hero-container {
     padding: 65px 5% 50px;
+    margin-top: 8px;
   }
 
   .services-hero h1 {
-    font-size: 36px;
+    font-size: 33px;
   }
 
   .services-hero-container > p {
-    font-size: 16px;
+    font-size: 15px;
   }
 }

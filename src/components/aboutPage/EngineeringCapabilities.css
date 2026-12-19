@@ -266,14 +266,15 @@
   }
   .engineering-capabilities-gallery {
     height: 320px;
-    gap: 10px;
+    gap: 8px;
   }
   .capabilities-gallery-large{
     height: 105%;
   }
 
   .capabilities-gallery-small {
-    gap: 10px;
+    gap: 6px;
+    height: 105%;
   }
 
   .engineering-capabilities-button {

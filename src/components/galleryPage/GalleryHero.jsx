@@ -1,3 +1,4 @@
+import { FaHome } from "react-icons/fa";
 import "./GalleryHero.css";
 
 function GalleryHero() {
@@ -6,13 +7,14 @@ function GalleryHero() {
       <div className="gallery-hero-overlay">
         <div className="gallery-hero-content">
 
-          {/* Breadcrumb at the top */}
           <div className="gallery-breadcrumb">
-            <a href="/">Home</a>
+            <a href="/">
+              <FaHome className="breadcrumb-home-icon" />
+              Home
+            </a>
             <span>/</span>
             <span>Projects</span>
           </div>
-
 
           <h1>
             Our<span> Project</span>

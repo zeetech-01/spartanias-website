@@ -492,6 +492,10 @@
     font-size: 14px;
     line-height: 1.6;
   }
+  .services-grid {
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
 }
 
 /* =========================================

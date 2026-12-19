@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "./ProjectCTA.css";
@@ -141,7 +142,7 @@ function ProjectCTA() {
                   }}
                 >
                   <Link
-                    to="/gallery"
+                    to="/gallery#project-gallery"
                     className="projects-preview-card"
                   >
                     <img
@@ -208,16 +209,28 @@ function ProjectCTA() {
 
           {/* EXPLORE ALL PROJECTS */}
 
-                <Link
-          to="/gallery#project-gallery"
-          className="projects-explore-link"
-        >
-          <span>Explore All Projects</span>
+          <Link
+            to="/gallery#project-gallery"
+            className="projects-explore-link"
+          >
+            <span>Explore All Projects</span>
 
-          <span className="projects-explore-arrow">
-            {/* Keep your existing SVG here */}
-          </span>
-        </Link>
+            <span className="projects-explore-arrow">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 12H19M19 12L12 5M19 12L12 19"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </span>
+          </Link>
 
         </div>
 

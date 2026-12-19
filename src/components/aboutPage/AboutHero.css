@@ -303,12 +303,12 @@
   }
   .about-hero-wrapper {
     height: 43vh;
-    min-height: 300px;
+    min-height: 350px;
   }
 
   .about-hero-content {
     padding: 0 5%;
-    margin-top: -570px;
+    margin-top: -550px;
     position: relative;
     z-index: 2;
   }

@@ -282,15 +282,13 @@
 }
 
 
-/* MOBILE RESPONSIVENESS */
 @media (max-width: 480px) {
   .hero {
     position: relative;
     width: 100%;
-    height: 63vh;
-    min-height: 547px;
-    max-height: 650px;
-    overflow: hidden;
+    height: 720px !important;
+    min-height: 630px !important;
+    max-height: none !important;
   }
 
   .hero-slide {
@@ -320,8 +318,9 @@
   }
 
   .hero-content {
-    padding: 20px 5% 50px;
-    top: -32px;
+    padding: 45px 5% 80px;
+    margin-top: -13px;
+    top: 0;
     transform: none;
   }
 
@@ -332,26 +331,26 @@
   }
 
   .hero-content h1 {
-    font-size: clamp(27px, 7vw, 34px);
-    line-height: 1.6;
-    margin-bottom: 12px;
+    font-size: clamp(28px, 7vw, 38px);
+    line-height: 1.55;
+    margin-bottom: 18px;
   }
 
   .hero-description {
-    font-size: 13px;
-    line-height: 1.4;
-    margin-bottom: 24px;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 28px;
   }
 
   .hero-buttons {
     display: flex;
-    gap: 15px;
+    gap: 12px;
     flex-wrap: wrap;
-    margin-top: 16px;
+    margin-top: 18px;
   }
 
   .hero-btn {
-    padding: 12px 17px;
+    padding: 13px 18px;
     font-size: 13px;
     border-width: 1px;
   }
@@ -359,7 +358,7 @@
   .hero-indicators {
     position: absolute;
     left: 6%;
-    bottom: 18px;
+    bottom: 25px;
     gap: 7px;
   }
 
@@ -376,28 +375,33 @@
 /* SMALL MOBILE */
 @media (max-width: 360px) {
   .hero {
-    min-height: 530px;
+     height: 500px !important;
+    min-height: 750px !important;
   }
 
   .hero-content {
-    top: -35px;
+    padding: 40px 5% 80px;
   }
-
+.hero-subtitle{
+  margin-bottom: 20px;
+}
   .hero-content h1 {
     font-size: 27px;
-    line-height: 1.5;
+    line-height: 1.4;
+    margin-bottom: 20px;
   }
 
   .hero-description {
-    font-size: 12px;
+    font-size: 13px;
+    line-height: 1.5;
   }
 
   .hero-buttons {
-    gap: 8px;
+    gap: 13px;
   }
 
   .hero-btn {
-    padding: 11px 14px;
-    font-size: 11px;
+    padding: 12px 15px;
+    font-size: 12px;
   }
 }
