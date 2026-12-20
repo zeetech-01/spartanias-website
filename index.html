@@ -5,10 +5,137 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+      body.splash-active {
+        overflow: hidden;
+      }
+
+      /* Hide the WhatsApp button while the splash is showing */
+      body.splash-active [class*="whatsapp" i],
+      body.splash-active a[href*="wa.me"],
+      body.splash-active a[href*="whatsapp.com"] {
+        display: none !important;
+      }
+
+      #splash {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        z-index: 2147483647;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #ffffff;
+        transition: opacity 1.6s ease 0.6s, transform 1.6s ease 0.6s;
+      }
+
+      /* Logo + text + loading bar */
+      .splash-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: clamp(12px, 3vw, 18px);
+        width: 100%;
+        padding: 0 20px;
+        text-align: center;
+        transition: transform 1.8s cubic-bezier(0.65, 0, 0.35, 1), opacity 1.2s ease;
+      }
+
+      .splash-logo {
+        width: clamp(64px, 20vw, 96px);
+        height: auto;
+        border-radius: 12px;
+        animation: pulse 2.2s ease-in-out infinite;
+      }
+
+      .splash-text {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        max-width: 100%;
+        opacity: 0;
+        animation: fadeUp 1.4s ease 0.5s forwards;
+      }
+      .splash-name {
+        font-family: "Manrope", sans-serif;
+        font-weight: 800;
+        font-size: clamp(1.25rem, 6.5vw, 1.9rem);
+        letter-spacing: clamp(2px, 1vw, 5px);
+        color: #111;
+        line-height: 1.1;
+      }
+      .splash-subtitle {
+        font-family: "Manrope", sans-serif;
+        font-weight: 600;
+        font-size: clamp(0.58rem, 2.7vw, 0.78rem);
+        letter-spacing: clamp(1px, 0.5vw, 2px);
+        color: #555;
+        line-height: 1.4;
+      }
+
+      .splash-bar {
+        width: clamp(110px, 38vw, 170px);
+        height: 3px;
+        background: #e5e5e5;
+        border-radius: 3px;
+        overflow: hidden;
+        opacity: 0;
+        animation: fadeUp 1.4s ease 0.9s forwards;
+      }
+      .splash-bar::after {
+        content: "";
+        display: block;
+        height: 100%;
+        width: 40%;
+        background: #111;
+        border-radius: 3px;
+        animation: slide 1.1s ease-in-out infinite;
+      }
+
+      /* Opening animation: content zooms forward, then the whole screen dissolves */
+      #splash.opening {
+        opacity: 0;
+        transform: scale(1.08);
+        pointer-events: none;
+      }
+      #splash.opening .splash-content {
+        transform: scale(1.35);
+        opacity: 0;
+      }
+
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.08); }
+      }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(18px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes slide {
+        0%   { transform: translateX(-100%); }
+        100% { transform: translateX(250%); }
+      }
+    </style>
   </head>
-  <body>
+  <body class="splash-active">
+    <div id="splash">
+      <div class="splash-content">
+        <img src="/src/assets/logo.jpg" alt="Spartanias Company Logo" class="splash-logo" />
+        <div class="splash-text">
+          <span class="splash-name">SPARTANIAS</span>
+          <span class="splash-subtitle">TECHNICAL ENGINEERING CO. LTD.</span>
+        </div>
+        <div class="splash-bar"></div>
+      </div>
+    </div>
+
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

@@ -38,7 +38,7 @@ function WhoWeAre() {
 
       <div className="who-we-are-image">
         <img
-          src="/public/cooling tower.jpg"
+          src="/cooling tower.jpg"
           alt="Industrial fabrication and engineering work"
         />
       </div>

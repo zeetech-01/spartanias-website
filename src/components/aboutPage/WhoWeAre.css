@@ -167,11 +167,15 @@
 /* SMALL MOBILE */
 
 @media (max-width: 480px) {
+  .who-we-are-container{
+    margin-top: -18px;
+  }
   .who-we-are-heading h2 {
     font-size: 27px;
   }
 .who-we-are-text p {
     font-size: 15px;
+    
 }
 
   .who-we-are-image img {

@@ -237,7 +237,7 @@
 ========================================= */
 @media (max-width: 768px) {
   .faq-hero {
-    min-height: 550px;
+    min-height: 530px;
     padding: 75px 6%;
     background-position: center 25%;
   }
@@ -313,7 +313,7 @@
 ========================================= */
 @media (max-width: 500px) {
   .faq-hero {
-    min-height: 440px;
+    min-height: 400px;
     padding: 65px 6%;
     background-position: center 20%;
   }
@@ -363,7 +363,7 @@
 ========================================= */
 @media (max-width: 380px) {
   .faq-hero {
-    min-height: 480px;
+    min-height: 460px;
     padding: 60px 5%;
   }
 

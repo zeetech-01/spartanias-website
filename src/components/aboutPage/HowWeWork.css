@@ -192,6 +192,9 @@
   }
 }
 @media (max-width: 600px) {
+  .how-we-work-container{
+    margin-top: -15px;
+  }
   .how-we-work-section {
     padding: 60px 5%;
   }

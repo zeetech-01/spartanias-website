@@ -1,3 +1,4 @@
+
 import { FaHouse, FaChevronRight } from "react-icons/fa6";
 import "./AboutHero.css";
 
@@ -11,10 +12,9 @@ function AboutHero() {
         <div className="about-hero-content">
           {/* BREADCRUMB */}
           <div className="about-breadcrumb">
-            <FaHouse className="breadcrumb-home-icon" />
-
             <a href="/" className="breadcrumb-home">
-              Home
+              <FaHouse className="breadcrumb-home-icon" />
+              <span>Home</span>
             </a>
 
             <FaChevronRight className="breadcrumb-separator" />
@@ -25,13 +25,14 @@ function AboutHero() {
           </div>
 
           {/* HERO TEXT */}
-          <h1>About <span className="spart_color"> Spartanias</span></h1>
+          <h1>
+            About <span className="spart_color">Spartanias</span>
+          </h1>
 
           <p>
-            A technical engineering company committed to delivering
-            dependable solutions through technical expertise,
-            quality execution and accountability.
-          </p>
+  Delivering dependable engineering solutions through expertise,
+  quality and accountability.
+</p>
         </div>
       </div>
     </section>
