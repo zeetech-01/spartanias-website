@@ -318,8 +318,8 @@
 
 @media (max-width: 540px) {
   .about-hero-wrapper {
-    height: 365px;
-    min-height: 365px;
+    height: 350px;
+    min-height: 350px;
   }
 
   .about-hero-sticky {
@@ -329,7 +329,8 @@
 
   .about-hero-content {
     padding: 0 6%;
-    margin-top: -50px;
+    margin-top: -100px!important;
+    /* margin-bottom: 100px; */
   }
 
   .about-breadcrumb {
